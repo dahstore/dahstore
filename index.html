@@ -758,7 +758,7 @@
       return CURRENCY_ICONS[key] ? `<div class="mb-0.5">${CURRENCY_ICONS[key]}</div>` : "";
     }
     function pointsFromPrice(p) {
-      return Math.floor((parseInt(String(p).replace(/[^\d]/g, ""), 10) || 0) * 2 / 50);
+      return Math.floor((parseInt(String(p).replace(/[^\d]/g, ""), 10) || 0) / 50);
     }
     function isAccountCategory(name) { return /عبر الحساب|فيفا موبيل|موبيل لجاند|رويال كاش/.test(name || ""); }
     function isWhatsappOnly(name) { return /اي فوتبول|تيك توك/.test(name || ""); }
@@ -870,15 +870,15 @@
             inputLabel: "أدخل ID حساب ببجي",
             inputPlaceholder: "مثال: 5192837465",
             packages: [
-              { title: "60 UC", subtitle: "شدات ببجي", price: "48 أوقية" },
-              { title: "120 UC", subtitle: "شدات ببجي", price: "96 أوقية" },
-              { title: "180 UC", subtitle: "شدات ببجي", price: "144 أوقية" },
-              { title: "240 UC", subtitle: "شدات ببجي", price: "192 أوقية" },
-              { title: "325 UC", subtitle: "شدات ببجي", price: "260 أوقية" },
-              { title: "385 UC", subtitle: "شدات ببجي", price: "308 أوقية" },
-              { title: "660 UC", subtitle: "شدات ببجي", price: "528 أوقية" },
-              { title: "720 UC", subtitle: "شدات ببجي", price: "576 أوقية" },
-              { title: "780 UC", subtitle: "شدات ببجي", price: "624 أوقية" }
+              { title: "60 UC", subtitle: "شدات ببجي", price: "50 أوقية" },
+              { title: "120 UC", subtitle: "شدات ببجي", price: "100 أوقية" },
+              { title: "180 UC", subtitle: "شدات ببجي", price: "150 أوقية" },
+              { title: "240 UC", subtitle: "شدات ببجي", price: "200 أوقية" },
+              { title: "325 UC", subtitle: "شدات ببجي", price: "271 أوقية" },
+              { title: "385 UC", subtitle: "شدات ببجي", price: "321 أوقية" },
+              { title: "660 UC", subtitle: "شدات ببجي", price: "550 أوقية" },
+              { title: "720 UC", subtitle: "شدات ببجي", price: "600 أوقية" },
+              { title: "780 UC", subtitle: "شدات ببجي", price: "650 أوقية" }
             ]
           },
           {
@@ -894,15 +894,15 @@
                 inputLabel: "أدخل ID حساب فري فاير",
                 inputPlaceholder: "مثال: 2849103847",
                 packages: [
-                  { title: "110 جوهرة", subtitle: "عبر الآيدي", price: "48 أوقية", points: 5, iconKey: "ffchest" },
-                  { title: "231 جوهرة", subtitle: "عبر الآيدي", price: "94 أوقية", points: 9, iconKey: "ffchest" },
-                  { title: "341 جوهرة", subtitle: "عبر الآيدي", price: "140 أوقية", points: 14, iconKey: "ffchest" },
-                  { title: "583 جوهرة", subtitle: "عبر الآيدي", price: "230 أوقية", points: 23, iconKey: "ffchest" },
-                  { title: "1188 جوهرة", subtitle: "عبر الآيدي", price: "480 أوقية", points: 48, iconKey: "ffchest" },
-                  { title: "2420 جوهرة", subtitle: "عبر الآيدي", price: "950 أوقية", points: 95, iconKey: "ffchest" },
-                  { title: "6028 جوهرة", subtitle: "عبر الآيدي", price: "2350 أوقية", points: 235, iconKey: "ffchest" },
-                  { title: "شهرية", subtitle: "عضوية شهرية", price: "480 أوقية", points: 48, iconKey: "ffgold" },
-                  { title: "الأسبوعية", subtitle: "عضوية أسبوعية", price: "110 أوقية", points: 11, iconKey: "ffpurple" }
+                  { title: "110 جوهرة", subtitle: "عبر الآيدي", price: "50 أوقية", points: 5, iconKey: "ffchest" },
+                  { title: "231 جوهرة", subtitle: "عبر الآيدي", price: "100 أوقية", points: 10, iconKey: "ffchest" },
+                  { title: "341 جوهرة", subtitle: "عبر الآيدي", price: "150 أوقية", points: 15, iconKey: "ffchest" },
+                  { title: "583 جوهرة", subtitle: "عبر الآيدي", price: "250 أوقية", points: 25, iconKey: "ffchest" },
+                  { title: "1188 جوهرة", subtitle: "عبر الآيدي", price: "500 أوقية", points: 50, iconKey: "ffchest" },
+                  { title: "2420 جوهرة", subtitle: "عبر الآيدي", price: "1000 أوقية", points: 100, iconKey: "ffchest" },
+                  { title: "6028 جوهرة", subtitle: "عبر الآيدي", price: "2500 أوقية", points: 250, iconKey: "ffchest" },
+                  { title: "شهرية", subtitle: "عضوية شهرية", price: "500 أوقية", points: 50, iconKey: "ffgold" },
+                  { title: "الأسبوعية", subtitle: "عضوية أسبوعية", price: "120 أوقية", points: 12, iconKey: "ffpurple" }
                 ]
               },
               account: {
